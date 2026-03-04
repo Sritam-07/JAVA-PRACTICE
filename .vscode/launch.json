@@ -1,0 +1,409 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "StudentAgeValidator",
+      "request": "launch",
+      "mainClass": "StudentAgeValidator",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "InterfacePractice",
+      "request": "launch",
+      "mainClass": "InterfacePractice",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "practice2",
+      "request": "launch",
+      "mainClass": "practice2",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "copyArray",
+      "request": "launch",
+      "mainClass": "copyArray",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Area_constructor",
+      "request": "launch",
+      "mainClass": "Area_constructor",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "DeletingArray",
+      "request": "launch",
+      "mainClass": "DeletingArray",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Exception_Practice",
+      "request": "launch",
+      "mainClass": "Exception_Practice",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Shape",
+      "request": "launch",
+      "mainClass": "Shape",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "MoneyCheck",
+      "request": "launch",
+      "mainClass": "MoneyCheck",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "ThrowException1",
+      "request": "launch",
+      "mainClass": "ThrowException1",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "NestedTryCatch",
+      "request": "launch",
+      "mainClass": "NestedTryCatch",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "AgeValidator",
+      "request": "launch",
+      "mainClass": "AgeValidator",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Buffer",
+      "request": "launch",
+      "mainClass": "Buffer",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Exception",
+      "request": "launch",
+      "mainClass": "Exception",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "practiceset4",
+      "request": "launch",
+      "mainClass": "practiceset4",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "StudentAge",
+      "request": "launch",
+      "mainClass": "StudentAge",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Bank",
+      "request": "launch",
+      "mainClass": "Bank",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "AbstractAnimal",
+      "request": "launch",
+      "mainClass": "AbstractAnimal",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "String_Practiceset",
+      "request": "launch",
+      "mainClass": "String_Practiceset",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Printname",
+      "request": "launch",
+      "mainClass": "Printname",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "SquareArea",
+      "request": "launch",
+      "mainClass": "SquareArea",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Cellphonefunc",
+      "request": "launch",
+      "mainClass": "Cellphonefunc",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Employee",
+      "request": "launch",
+      "mainClass": "Employee",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "AnimalInheritance",
+      "request": "launch",
+      "mainClass": "AnimalInheritance",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "ReversefirstandlastString",
+      "request": "launch",
+      "mainClass": "ReversefirstandlastString",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Firstlastreverse",
+      "request": "launch",
+      "mainClass": "Firstlastreverse",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Fibonacci",
+      "request": "launch",
+      "mainClass": "Fibonacci",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "perfect",
+      "request": "launch",
+      "mainClass": "perfect",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "CheckTriangle",
+      "request": "launch",
+      "mainClass": "CheckTriangle",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "ElectricChareges",
+      "request": "launch",
+      "mainClass": "ElectricChareges",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "GradeAddEncryptAndDecrypt",
+      "request": "launch",
+      "mainClass": "GradeAddEncryptAndDecrypt",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "CountNotes",
+      "request": "launch",
+      "mainClass": "CountNotes",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "NccEligibility",
+      "request": "launch",
+      "mainClass": "NccEligibility",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "StudentRemark",
+      "request": "launch",
+      "mainClass": "StudentRemark",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Check",
+      "request": "launch",
+      "mainClass": "Check",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "KmToMiles",
+      "request": "launch",
+      "mainClass": "KmToMiles",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Print",
+      "request": "launch",
+      "mainClass": "Print",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Name",
+      "request": "launch",
+      "mainClass": "Name",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Stone_paper_scissor",
+      "request": "launch",
+      "mainClass": "Stone_paper_scissor",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "calculator_boardExam",
+      "request": "launch",
+      "mainClass": "calculator_boardExam",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "ROCK_PAPER_SCISSOR",
+      "request": "launch",
+      "mainClass": "ROCK_PAPER_SCISSOR",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "strong",
+      "request": "launch",
+      "mainClass": "strong",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "armstrong",
+      "request": "launch",
+      "mainClass": "armstrong",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "palliandrome",
+      "request": "launch",
+      "mainClass": "palliandrome",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "factorial",
+      "request": "launch",
+      "mainClass": "factorial",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "leapyear",
+      "request": "launch",
+      "mainClass": "leapyear",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "methodsstring",
+      "request": "launch",
+      "mainClass": "methodsstring",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "New",
+      "request": "launch",
+      "mainClass": "New",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "calculator",
+      "request": "launch",
+      "mainClass": "calculator",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Maths",
+      "request": "launch",
+      "mainClass": "Maths",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "upercase_and_lowercase",
+      "request": "launch",
+      "mainClass": "upercase_and_lowercase",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "Reverese",
+      "request": "launch",
+      "mainClass": "Reverese",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "story",
+      "request": "launch",
+      "mainClass": "story",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "type": "java",
+      "name": "sum2",
+      "request": "launch",
+      "mainClass": "sum2",
+      "projectName": "JAVA_5144f6a2"
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/dsrit/JAVA",
+      "program": "c:/Users/dsrit/JAVA/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
